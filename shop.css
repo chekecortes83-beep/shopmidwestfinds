@@ -1,4 +1,4 @@
-:root{--green:#1b452f;--green-soft:#4a6b58;--cream:#fbf6ee;--ivory:#fffdf9;--blush:#e8c4c0;--rose:#c98b8b;--rose-deep:#a8636a;--gold:#c9a24b;--line:#eadfce}
+:root{--green:#1b452f;--green-soft:#4a6b58;--cream:#fbf6ee;--ivory:#fffdf9;--blush:#e8c4c0;--rose:#c98b8b;--rose-deep:#8f5158;--gold:#c9a24b;--line:#eadfce}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--cream);font-family:'Poppins',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--green);min-height:100vh}
 .page{max-width:480px;margin:0 auto;padding:36px 16px 48px}
@@ -18,9 +18,14 @@ h2.picks-title::after,h2.shop-title::after{content:'';display:block;width:44px;h
 .card{background:var(--ivory);border:1px solid var(--line);border-radius:20px;box-shadow:0 4px 14px rgba(27,69,47,.07);display:flex;align-items:center;gap:12px;padding:12px}
 .card img{width:84px;height:84px;object-fit:cover;object-position:50% 30%;background:#f3ebe0;border-radius:14px;flex-shrink:0}
 .card .info{flex:1;min-width:0}
+.card .ph{width:84px;height:84px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;background:var(--green);border:2px solid var(--ivory);color:var(--gold);font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:.86rem;line-height:1.15;overflow-wrap:anywhere;hyphens:manual}
+.card .ph::before{content:'\2726';display:block;font-size:.7rem;margin-bottom:3px}
+.card .ph{flex-direction:column}
+p.disc{font-size:.72rem;text-align:center;color:var(--green-soft);line-height:1.45;padding:0 10px 12px;margin-top:-4px}
+details.cat .products p.disc{padding:2px 6px 4px;margin-top:0}
 .card h2{font-size:.84rem;font-weight:600;line-height:1.25;color:var(--green)}
 .card p.blurb{font-size:.73rem;font-weight:400;color:var(--green-soft);line-height:1.4;padding-top:4px}
-a.buy{display:inline-block;background:var(--rose-deep);color:#fff;text-decoration:none;font-weight:600;font-size:.7rem;line-height:1.2;padding:10px 14px;border-radius:999px;text-align:center;flex-shrink:0;box-shadow:0 3px 8px rgba(168,99,106,.3)}
+a.buy{display:inline-block;background:var(--rose-deep);color:#fff;text-decoration:none;font-weight:600;font-size:.7rem;line-height:1.2;padding:10px 14px;border-radius:999px;text-align:center;flex-shrink:0;box-shadow:0 3px 8px rgba(143,81,88,.3)}
 .card.soon{display:block;text-align:center;padding:22px 18px;font-weight:500;font-size:.85rem;color:var(--green-soft);background:transparent;border:1.5px dashed var(--blush);box-shadow:none}
 .soon-star{color:var(--gold);margin-right:8px}
 .wheel-wrap{position:relative}
