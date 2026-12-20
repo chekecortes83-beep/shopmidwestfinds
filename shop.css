@@ -54,3 +54,8 @@ details.cat .products{display:flex;flex-direction:column;gap:14px;padding:16px 0
 footer{text-align:center;font-size:.72rem;color:var(--green-soft);padding:40px 12px 0;line-height:1.6;border-top:1px solid var(--line);margin-top:40px}
 footer a{color:var(--rose-deep)}
 @media(min-width:900px){body{background-color:#f4ecdf}.page{padding-top:56px}}
+
+/* shop the slideshows (mf_amazon.py) */
+.slideshows{margin:18px 0 8px}
+.slideshows .ss-list{display:flex;flex-direction:column;gap:10px}
+.slideshows .card.ss h2{font-size:17px}
