@@ -572,7 +572,7 @@
 </script>
 <script>
 /* Per-platform Amazon tracking (2026-11-14): bio links carry ?src=tt|ig|fb|th|yt|pin|cmt.
-   The matching Associates tag replaces shopmw-site-20 on every Amazon link, so the
+   The matching Associates tag replaces shopmw-site-20 (and the slideshow list's shopmw-tt-20) on every Amazon link, so the
    orders report shows which platform drove each sale. Remembered for 30 days. */
 (function () {
   var TAGS = {tt: "shopmw-tt-20", ig: "shopmw-ig-20", fb: "shopmw-fb-20", th: "shopmw-th-20",
@@ -585,7 +585,7 @@
   } catch (e) {}
   if (!src || !TAGS[src]) return;
   document.querySelectorAll('a[href*="amazon.com/"]').forEach(function (a) {
-    a.href = a.href.replace(/tag=shopmw-site-20/, "tag=" + TAGS[src]);
+    a.href = a.href.replace(/tag=shopmw-(site|tt)-20/, "tag=" + TAGS[src]);
   });
 })();
 </script>
