@@ -5,7 +5,7 @@ body{background:var(--bg);color:var(--text);font-family:'Poppins',-apple-system,
 header{display:flex;align-items:center;gap:12px;margin-bottom:18px}
 header img{border-radius:50%;object-fit:cover}
 h1{font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;font-weight:600}
-.find{margin-bottom:14px}
+.find{margin-bottom:18px}
 .find label{display:block;color:var(--soft);font-size:.9rem;margin-bottom:8px}
 .find div{display:flex;gap:8px}
 .find input{flex:1;min-width:0;height:48px;padding:0 16px;font:inherit;font-size:1.1rem;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px}
@@ -24,7 +24,7 @@ input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{o
 .look:first-child .name{font-size:1.15rem}
 .go{margin-top:auto;padding-top:3px;font-size:.9rem;font-weight:600;color:var(--gold)}
 .look.hit img,.row.hit{outline:3px solid var(--gold);outline-offset:2px}
-.disc{margin:0 0 14px;font-size:.82rem;color:var(--soft)}
+footer p{margin-bottom:8px}
 .looks{margin-bottom:26px}
 .old{border-top:1px solid var(--line)}
 .old summary{display:flex;justify-content:space-between;padding:16px 2px;font-weight:500;cursor:pointer;list-style:none}
